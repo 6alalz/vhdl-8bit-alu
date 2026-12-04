@@ -1,0 +1,68 @@
+# ---- GHDL / simulation output ----
+*.cf
+*.o
+*.vcd
+*.ghw
+*.fst
+*.wlf
+tb_alu
+tb_alu.exe
+work/
+work-obj*.cf
+
+# ---- Other HDL tools ----
+transcript
+modelsim.ini
+*.jou
+*.pb
+.Xil/
+xsim.dir/
+db/
+incremental_db/
+output_files/
+simulation/
+
+# ---- Build / dist ----
+build/
+dist/
+out/
+
+# ---- IDEs ----
+.idea/
+.vscode/
+*.swp
+*~
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Logs / temp ----
+*.log
+*.tmp
+*.bak
+
+# ---- Environment & secrets ----
+.env
+.env.*
+!.env.example
+credentials.json
+service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+google-services.json
+GoogleService-Info.plist
+
+# ---- Local data / reports ----
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.pdf
